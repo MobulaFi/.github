@@ -4,12 +4,12 @@
 <p align="center">
   <a href="https://mobula.io">
     <picture>
-      <img alt="tempo combomark" src="https://i.imgur.com/AIE87S0.png" width="auto" height="120">
+      <img alt="tempo combomark" src="https://i.imgur.com/AIE87S0.png" height="120">
     </picture>
   </a>
 </p>
 
-<br>s
+<br>
 <br>
 
 [Mobula](https://docs.mobula.io/) Mobula is a real-time onchain trading & wallet infra focusing on latency, coverage & consistency.
