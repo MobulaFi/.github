@@ -1,0 +1,36 @@
+{
+  "name": "mobula-portfolio-cookbook",
+  "version": "1.0.0",
+  "description": "Crypto portfolio tracking examples using Mobula API across 50+ blockchains",
+  "main": "examples/typescript/basic_portfolio.ts",
+  "scripts": {
+    "basic": "npx ts-node examples/typescript/basic_portfolio.ts",
+    "multi-wallet": "npx ts-node examples/typescript/multi_wallet.ts",
+    "transactions": "npx ts-node examples/typescript/transaction_history.ts",
+    "lint": "eslint examples/typescript/**/*.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mobula",
+    "crypto",
+    "portfolio",
+    "blockchain",
+    "ethereum",
+    "defi",
+    "wallet",
+    "tracking",
+    "api"
+  ],
+  "author": "Mobula",
+  "license": "MIT",
+  "dependencies": {
+    "typescript": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
